@@ -1,0 +1,11 @@
+{
+  "name": "krikbuzz-qa",
+  "private": true,
+  "type": "module",
+  "description": "Browser QA for Krikbuzz Live: overflow and axe checks (qa.mjs) and functional flows (functional.mjs). Run against a running production server on port 3100.",
+  "dependencies": {
+    "@sparticuz/chromium": "131",
+    "puppeteer-core": "23",
+    "axe-core": "4"
+  }
+}
